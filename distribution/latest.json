@@ -1,10 +1,10 @@
 {
   "packageName": "com.lumina.player",
-  "versionCode": 32,
-  "versionName": "0.8.20",
+  "versionCode": 33,
+  "versionName": "0.8.21",
   "minSdk": 26,
-  "apkUrl": "https://github.com/esouzajr-cloud/lumina-atualizacoes/releases/download/v0.8.20/LuminaPlayer.apk",
-  "sha256": "5197a57c78f578904287951dc4699cc2ac9bba22a6505e72bdbb9169a991371e",
+  "apkUrl": "https://github.com/esouzajr-cloud/lumina-atualizacoes/releases/download/v0.8.21/LuminaPlayer.apk",
+  "sha256": "e888aca0c59d9fa0905f6d2af3e498b6741376492d0ba3e67fed9b7a32189416",
   "size": 5640830,
-  "notes": "Melhora a identificação pelo título e descrição do EPG, prioriza canais da partida e canais esportivos, mantém busca em todos os canais e adiciona atualização isolada do guia. Player, listas e lembretes preservados."
+  "notes": "Exclusão em lotes com progresso e cancelamento. Controle de atualizações simultâneas e limite de espera na transferência da lista."
 }
