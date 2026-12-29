@@ -1,10 +1,10 @@
 {
   "packageName": "com.lumina.player",
-  "versionCode": 33,
-  "versionName": "0.8.21",
+  "versionCode": 34,
+  "versionName": "0.8.22",
   "minSdk": 26,
-  "apkUrl": "https://github.com/esouzajr-cloud/lumina-atualizacoes/releases/download/v0.8.21/LuminaPlayer.apk",
-  "sha256": "e888aca0c59d9fa0905f6d2af3e498b6741376492d0ba3e67fed9b7a32189416",
+  "apkUrl": "https://github.com/esouzajr-cloud/lumina-atualizacoes/releases/download/v0.8.22/LuminaPlayer.apk",
+  "sha256": "0ee4a2d72d381d87a2c9410dc9f0945d60a8f381c69730802bc8e58483e3ac9c",
   "size": 5640830,
-  "notes": "Exclusão em lotes com progresso e cancelamento. Controle de atualizações simultâneas e limite de espera na transferência da lista."
+  "notes": "Atualizacao incremental para listas M3U com novos itens no final. Verificacao do trecho salvo antes de reutilizar o catalogo."
 }
